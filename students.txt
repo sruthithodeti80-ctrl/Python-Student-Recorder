@@ -1,0 +1,2 @@
+101,sruthi,sruthi@2005,234567890,MBA
+101,lavanya,la vanya80@gmail.com,1234567890,Inter
